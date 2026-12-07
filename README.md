@@ -4,6 +4,8 @@ A prototype that puts the public compliance record of Indian banks in one place:
 
 > **Prototype, not a rating.** Built on public data only, with a penalty list that is not exhaustive. It is not endorsed by any bank or regulator, is not legal or financial advice, and a score here says nothing definitive about any bank's compliance. See [Limitations](#limitations).
 
+**[Open the live dashboard](https://prathmeshkoyande23-cmyk.github.io/compliance-transparency-index/)**
+
 ![Dashboard](docs/images/dashboard.png)
 
 *Screenshots show the fictional sample dataset.*
