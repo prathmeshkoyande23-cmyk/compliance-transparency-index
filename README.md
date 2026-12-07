@@ -122,6 +122,6 @@ Copyright (c) 2026 Prathmesh Koyande. All rights reserved. The source is publish
 
 ## Author
 
-Prathmesh Koyande · `<LinkedIn URL>`
+Prathmesh Koyande · [LinkedIn](https://www.linkedin.com/in/prathmesh-kamalakar-koyande/) · [Portfolio](https://prathmeshkoyande23-cmyk.github.io/)
 
 Comments, critique and corrections from people in banking compliance, regtech and supervision are welcome.
